@@ -1,0 +1,23 @@
+{
+  "title": "In silico analysis of SLC20A2 c.687dupT (p.Val230CysfsTer28): code and raw outputs",
+  "upload_type": "software",
+  "description": "Scripts, inputs and raw outputs for the in silico analysis (pathogenicity prediction, ACMG/AMP classification, nonsense-mediated decay prediction, AlphaGenome 2 and RNAfold) of the SLC20A2 c.687dupT variant in primary familial brain calcification.",
+  "creators": [
+    {
+      "name": "Ozkan, Ramazan",
+      "affiliation": "Middle East Technical University (METU), Department of Biological Sciences, Ankara, Türkiye"
+    },
+    {
+      "name": "Kiris, Erkan",
+      "affiliation": "Middle East Technical University (METU), Department of Biological Sciences, Ankara, Türkiye"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "SLC20A2",
+    "primary familial brain calcification",
+    "nonsense-mediated decay",
+    "ACMG",
+    "AlphaGenome"
+  ]
+}

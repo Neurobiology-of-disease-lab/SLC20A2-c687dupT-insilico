@@ -1,0 +1,3 @@
+run	mut_start	mut_end	mut_nmd	note	wt_nmd	PTC.Stop	have.ptc	mutseq_length	last_exon_exon_junction	n.exon	masonmd_txid	wt_cds_length
+correct_flanking	42302206	42302207	TRUE	 	FALSE	769	TRUE	1960	1793	10	33415	1959
+old_input_single	42302207	42302207	TRUE	 	FALSE	727	TRUE	1961	1794	10	33415	1959

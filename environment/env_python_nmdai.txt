@@ -1,0 +1,12 @@
+einops==0.8.1
+genomekit @ file:///Users/runner/miniforge3/conda-bld/genomekit_1759758149057/work
+numpy==1.26.4
+pandas @ file:///Users/runner/miniforge3/conda-bld/pandas_1759265743841/work
+scikit-learn @ file:///Users/runner/miniforge3/conda-bld/scikit-learn_1757406234687/work/dist/scikit_learn-1.7.2-cp310-cp310-macosx_11_0_arm64.whl#sha256=bb66f143da543e6bda8f24b531737ff6db838b0300a8c5847c06bc7b08fff666
+scipy @ file:///Users/runner/miniforge3/conda-bld/scipy-split_1739790705989/work/dist/scipy-1.15.2-cp310-cp310-macosx_11_0_arm64.whl#sha256=7edcf528c303a2d0aa5afa5be176589f18a84d21a8d85f1972553ab95cab0933
+torch==2.2.2
+transformers==4.50.3
+mamba-ssm==1.2.0.post1 (source copy, selective_scan_ref patch; causal_conv1d absent)
+genomekit 7.2.1
+3.10.22
+NMDetectiveAI.pt sha256 7e27399e9b825ebce97bb93e269081d87b153122caa2bc140919ab9f601aa74c

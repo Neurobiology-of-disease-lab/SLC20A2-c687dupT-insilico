@@ -1,0 +1,25 @@
+field	Ensembl VEP web (2026-11-24)	Ensembl VEP REST, release 116 (2026-11-27)
+Location	8:42444689-42444689	8:42444689-42444688 (insertion)
+Allele	A	A
+Consequence	frameshift_variant	frameshift_variant
+IMPACT	HIGH	HIGH
+SYMBOL	SLC20A2	SLC20A2
+Feature_type	Transcript	Transcript
+Feature	ENST00000520262.6	ENST00000520262.6
+EXON	6/11	6/11
+HGVSc	ENST00000520262.6:c.687dup	ENST00000520262.6:c.687dup
+HGVSp	ENSP00000429754.1:p.Val230CysfsTer28	ENSP00000429754.1:p.Val230CysfsTer28
+SYMBOL_SOURCE	HGNC	HGNC
+MANE	MANE_Select	MANE_Select
+MANE_SELECT	NM_001257180.2	NM_001257180.2
+LOEUF	0.644	0.6669
+SpliceAI_pred_DP_AG	-35	-34
+SpliceAI_pred_DP_AL	-33	-32
+SpliceAI_pred_DP_DG	-36	-35
+SpliceAI_pred_DP_DL	-43	-42
+SpliceAI_pred_DS_AG	0	0
+SpliceAI_pred_DS_AL	0	0
+SpliceAI_pred_DS_DG	0	0
+SpliceAI_pred_DS_DL	0.02	0.02
+SpliceAI_pred_SYMBOL	SLC20A2	SLC20A2
+PHENOTYPES	Bilateral_striopallidodentate_calcinosis+Orphanet+ENSG00000168575,ClinVar:_phenotype_not_specified+ClinVar+rs144390898,SLC20A2-related_disorder+ClinVar+rs144390898	BASAL GANGLIA CALCIFICATION, IDIOPATHIC, 1 (GenCC, GenCC Strong, Autosomal dominant, Genomics England PanelApp); BASAL GANGLIA CALCIFICATION, IDIOPATHIC, 1 (MIM_morbid); Bilateral striopallidodentate calcinosis (Orphanet); Idiopathic basal ganglia calcification 1 (GenCC, GenCC Strong, Autosomal dominant, Labcorp Genetics (formerly Invitae))

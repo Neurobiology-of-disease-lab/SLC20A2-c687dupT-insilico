@@ -1,0 +1,267 @@
+ MutationTaster - Results 
+ MutationTaster - Results 
+ mutation t @ sting 
+ 	 NEVER press reload or F5 - unless you want to start from the very beginning. Input seems to be ok - now mapping the variant to the different transcripts... 
+ Querying Taster for transcript #1: ENST00000342228 Querying Taster for transcript #2: ENST00000520262 Querying Taster for transcript #3: ENST00000520179 MT speed 0.49 s - this script 0.240398 s 
+ Transcript summary: Permalink Transcript Gene symbol Prediction Tree vote Model Prediction problem Splice site change Known ClinVar disease mutation Potential ClinVar disease mutation Amino acid changes Variant type dbSNP ID Protein length Features at a glance ENST00000520179 SLC20A2 Deleterious (ClinVar) 188|12 complex_ aae No Yes V230Cfs*28 Insertion NMD Amino acid sequence changed 
+ Frameshift 
+ Known disease mutation: ClinVar ID 2098481 (pathogenic) 
+ NMD 
+ Protein features (might be) affected 
+ ENST00000520262 SLC20A2 Deleterious (ClinVar) 188|12 complex_ aae No Yes V230Cfs*28 Insertion NMD Amino acid sequence changed 
+ Frameshift 
+ Known disease mutation: ClinVar ID 2098481 (pathogenic) 
+ NMD 
+ Protein features (might be) affected 
+ ENST00000342228 SLC20A2 Deleterious (ClinVar) 188|12 complex_ aae No Yes V230Cfs*28 Insertion NMD Amino acid sequence changed 
+ Frameshift 
+ Known disease mutation: ClinVar ID 2098481 (pathogenic) 
+ NMD 
+ Protein features (might be) affected 
+	const transposeTable = (tbody, newContainerType = "tbody") => {
+	 const rows = Array.from(tbody.querySelectorAll("tr"))
+	 const newTbody = document.createElement(newContainerType)
+	 for (let rowIdx = 0; rowIdx < rows.length; rowIdx++) {
+	 const row = rows[rowIdx]
+	 const cells = Array.from(row.querySelectorAll("td, th"))
+	 for (let cellIdx = 0; cellIdx < cells.length; cellIdx++ ) {
+	 const cell = cells[cellIdx]
+	 // const newRow = newRows[cellIdx] || document.createElement("tr")
+	 const newRow = newTbody.children[cellIdx] || document.createElement("tr")
+	 if (!newTbody.children[cellIdx]) {
+	 	newTbody.appendChild(newRow)
+	 }
+	 newRow.appendChild(cell.cloneNode(true))
+	 }
+	 }
+	 tbody.innerHTML = newTbody.innerHTML;
+	tbody.classList.add("transposed");
+	}
+	var rl = document.getElementsByClassName("resultlinks")[0];
+	transposeTable(rl, "table");
+ MutationTaster - Results 
+ mutation t @ sting 
+ 	 Variant: 842302206CCA_3_ENST00000520179 Back to summary table 
+	 Prediction: Deleterious Permalink 
+	 Summary: 
+	 Amino acid sequence changed 
+ Frameshift 
+ Known disease mutation: ClinVar ID 2098481 (pathogenic) 
+ NMD 
+ Protein features (might be) affected 
+	 Model: complex_aae 
+	 Tree vote: 188|12 (del | benign) ? 
+	 Automatic classification due to ClinVar 
+	 Analysed issue 
+	 Analysis result 
+	 Phys. location chr8:42302206_42302207insA
+	 show variant in all transcripts &nbsp;&nbsp;&nbsp; IGV 
+ Gene symbol <a target="_blank"
+	href="https://www.genecascade.org/gd-cgi/results.cgi?genesymbol=SLC20A2">SLC20A2 
+ ExAC LOF metrics LOF: 0.86, misssense: 3.03, synonymous: 0.61 
+ Ensembl transcript ID ENST00000520179.1 
+ Genbank transcript ID NM_001257181 (by similarity) 
+ UniProt peptide Q08357 
+ Variant type Insertion 
+ Gene region CDS 
+ DNA changes c.687_688insT g.94863_94864insT 
+ AA changes V230Cfs*28 
+ Frameshift Yes 
+ Length of protein NMD 
+ Pathogenic variant (ClinVar) not provided pathogenic ClinVar 
+ Known variant Variant was not found in ExAC ,
+	 1000G , or gnomAD . dbSNP ID: rs2487297016 
+ Phylogenetic conservation PhyloP PhastCons 
+ (flanking) 5.25 1 (flanking) -0.934 0.162 ? 
+ Splice sites No abrogation of potential splice sites 
+ Distance from splice site N/A 
+ Kozak consensus sequence altered? No 
+ poly(A) signal N/A 
+ Protein conservation Species Match Gene AA Alignment Human&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M R R K I T G K L Q K E G A L S R V S D E S L S K V Q E A E S P V F K E L P G A K A N D D S T I P L T G A A G E T L G T S E G T S A G S H P R A A Y G R A L S M T H G S V K S P I S N G T F G F D G H T R S 
+ mutated&nbsp;&nbsp; no alignment&nbsp;&nbsp; &nbsp;&nbsp; n/a 
+ Ptroglodytes&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSPTRG00000020206 &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M R R K I T G K L Q K E G A L S R V S D E S L S K V Q E A E S P V F K E L P G A K A N D D S T I P L T G A A G E T S G T L E G 
+ Mmulatta&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSMMUG00000020186 &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M R R K I T G K L Q K E G A L S R V S D E S L S K V Q E A E S P V F K E L P G A K A N D D S T I P L T G A A G E T S G T S E G 
+ Fcatus&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSFCAG00000010077 &nbsp;&nbsp; 230 S F G V A L L F A L F V W L F V C P W M R R K I A G K L Q K E A A L S R V S D E S L S K I Q E V E S P V F K E L P G A K A N D D S T V P L T G S A G E P S G T S E G 
+ Mmusculus&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSMUSG00000037656 &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M K R K I A G R L E K E S A L S R A S D E S L R K V Q E A E S P G F K E L P G A K P S D D S A V P L T S L A G E A V G A S E G 
+ Ggallus&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSGALG00000038336 &nbsp;&nbsp; 230 S L G V S L V F A V L V W I F V C P W M K R K I E S R L K K D A A L S R I S D E S L D K I Q D E E T S V F K E L P G A K A S D E S S V P L T G S V T E A A G A S D T 
+ Trubripes&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSTRUG00000016698 &nbsp;&nbsp; 230 T L A E S L V C A G L V W V F V C P W M R R K I A S R L R K E Q A L S R I S D E V L D K I P E E E E E S P V F K E L P G A K G T D E A V V P L T A G S D R S T R D 
+ Drerio&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSDARG00000060796 &nbsp;&nbsp; 230 T L A G A L V C A G L V W I F V C P W M R R K I A S R L K K E H A L S R I S D E S L D K I P E E E E E A P V F K E L P G A K S S N D A V L P M T E E S T G E L N S 
+ Dmelanogaster&nbsp;&nbsp; partly conserved&nbsp;&nbsp; FBgn0260795 &nbsp;&nbsp; 232 S F G L S L L V A L L T Q L V V V P L Q R R K - - - - - - - - - - - - - - - - - - I A K R L R A E N P V K F N F E D S V E S S P S G S P K K Q R R P L S L - V S E G K - - 
+ Celegans&nbsp;&nbsp; no alignment&nbsp;&nbsp; WBGene00007141 &nbsp;&nbsp; n/a 
+ Xtropicalis&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSXETG00000009532 &nbsp;&nbsp; 143 S I G I A I I F A L I V W F F V C P W M K K K I A S R L K K E G A L S R I S E E S L D K I Q D E E T S V F K E L P G A K G N D E S A L P L T S S S T D A A V A S D S V S N G N - T R V P Y G R A A S M T N G S I R S P I 
+ Protein features Start (aa) End (aa) Feature Details &nbsp; 214 234 TRANSMEM Helical lost 214 234 TRANSMEM Helical lost 235 482 TOPO_DOM Cytoplasmic lost 235 482 TOPO_DOM Cytoplasmic lost 253 253 MOD_RES Phosphoserine lost 253 253 MOD_RES Phosphoserine lost 256 256 MOD_RES Phosphoserine lost 256 256 MOD_RES Phosphoserine lost 259 259 MOD_RES Phosphoserine lost 259 259 MOD_RES Phosphoserine lost 268 268 MOD_RES Phosphoserine lost 268 268 MOD_RES Phosphoserine lost 316 316 MOD_RES Phosphoserine lost 316 316 MOD_RES Phosphoserine lost 385 385 MOD_RES Phosphoserine lost 385 385 MOD_RES Phosphoserine lost 483 503 TRANSMEM Helical lost 483 503 TRANSMEM Helical lost 504 530 TOPO_DOM Extracellular lost 504 530 TOPO_DOM Extracellular lost 506 506 MUTAGEN D->N: Impairs phosphate transport; no effect on retroviral receptor function. lost 506 506 MUTAGEN D->N: Impairs phosphate transport; no effect on retroviral receptor function. lost 531 551 TRANSMEM Helical lost 531 551 TRANSMEM Helical lost 552 571 TOPO_DOM Cytoplasmic lost 552 571 TOPO_DOM Cytoplasmic lost 572 586 TRANSMEM Helical lost 572 586 TRANSMEM Helical lost 575 575 MUTAGEN E->Q: Abolishes phosphate but not sodium uptake; when associated with Q-55 and Q-91. lost 575 575 MUTAGEN E->D,K: Abolishes sodium-dependent phosphate transport; no effect on retroviral receptor function. lost 575 575 MUTAGEN E->Q: Abolishes phosphate but not sodium uptake; when associated with Q-55 and Q-91. lost 575 575 MUTAGEN E->D,K: Abolishes sodium-dependent phosphate transport; no effect on retroviral receptor function. lost 587 593 TOPO_DOM Extracellular lost 587 593 TOPO_DOM Extracellular lost 594 609 TRANSMEM Helical lost 594 609 TRANSMEM Helical lost 610 621 TOPO_DOM Cytoplasmic lost 610 621 TOPO_DOM Cytoplasmic lost 622 642 TRANSMEM Helical lost 622 642 TRANSMEM Helical lost 643 652 TOPO_DOM Extracellular lost 643 652 TOPO_DOM Extracellular lost 
+ AA sequence altered Yes 
+ Chromosome 8 
+ Strand -1 
+ Original gDNA sequence snippet CCCTCCTGTTCGCTTTTTTT GTGTGGCTCTTCGTGTGTCC 
+ Altered gDNA sequence snippet CCCTCCTGTTCGCTTTTTTT T GTGTGGCTCTTCGTGTGTCC 
+ Original cDNA sequence snippet CCCTCCTGTTCGCTTTTTTT GTGTGGCTCTTCGTGTGTCC 
+ Altered cDNA sequence snippet CCCTCCTGTTCGCTTTTTTT T GTGTGGCTCTTCGTGTGTCC 
+ Wildtype AA sequence MAMDEYLWMV ILGFIIAFIL AFSVGANDVA NSFGTAVGSG VVTLRQACIL ASIFETTGSV LLGAKVGETI RKGIIDVNLY NETVETLMAG EVSAMVGSAV WQLIASFLRL PISGTHCIVG STIGFSLVAI GTKGVQWMEL VKIVASWFIS PLLSGFMSGL LFVLIRIFIL KKEDPVPNGL RALPVFYAAT IAINVFSIMY TGAPVLGLVL PMWAIALISF GVALLFAFFV WLFVCPWMRR KITGKLQKEG ALSRVSDESL SKVQEAESPV FKELPGAKAN DDSTIPLTGA AGETLGTSEG TSAGSHPRAA YGRALSMTHG SVKSPISNGT FGFDGHTRSD GHVYHTVHKD SGLYKDLLHK IHIDRGPEEK PAQESNYRLL RRNNSYTCYT AAICGLPVHA TFRAADSSAP EDSEKLVGDT VSYSKKRLRY DSYSSYCNAV AEAEIEAEEG GVEMKLASEL ADPDQPREDP AEEEKEEKDA PEVHLLFHFL QVLTACFGSF AHGGNDVSNA IGPLVALWLI YKQGGVTQEA ATPVWLLFYG GVGICTGLWV WGRRVIQTMG KDLTPITPSS GFTIELASAF TVVIASNIGL PVSTTHCKVG SVVAVGWIRS RKAVDWRLFR NIFVAWFVTV PVAGLFSAAV MALLMYGILP YV* 
+ Mutated AA sequence MAMDEYLWMV ILGFIIAFIL AFSVGANDVA NSFGTAVGSG VVTLRQACIL ASIFETTGSV LLGAKVGETI RKGIIDVNLY NETVETLMAG EVSAMVGSAV WQLIASFLRL PISGTHCIVG STIGFSLVAI GTKGVQWMEL VKIVASWFIS PLLSGFMSGL LFVLIRIFIL KKEDPVPNGL RALPVFYAAT IAINVFSIMY TGAPVLGLVL PMWAIALISF GVALLFAFF C V A L R V S V D A E E N N R Q I T K R R C F I T S I * 
+ Position of stopcodon in wt / mu CDS 1959 / 771 
+ Position (AA) of stopcodon in wt / mu AA sequence 653 / 257 
+ Position of stopcodon in wt / mu cDNA 2284 / 1096 
+ Position of start ATG in wt / mu cDNA 326 / 326 
+ Last intron/exon boundary 2119 
+ Theoretical NMD boundary in CDS 1743 
+ Length of CDS 1959 
+ Coding sequence (CDS) position 687 / 688 
+ cDNA position 1012 / 1013 
+ gDNA position 94863 / 94864 
+ Chromosomal position 42302206 / 42302207 
+ Speed 0.16 s 
+	All positions are in basepairs (bp) if not explicitly stated differently. cDNA/gDNA/chromosomal position: Ins/del are shown as 'last normal base / first normal base'. 
+	AA/aa: amino acid; CDS: coding sequence; mu: mutated; NMD: nonsense-mediated mRNA decay; nt: nucleotide; wt: wildtype; TGP: 1000 Genomes Project 
+	 Back to summary table 
+ MutationTaster - Results 
+ mutation t @ sting 
+ 	 Variant: 842302206CCA_2_ENST00000520262 Back to summary table 
+	 Prediction: Deleterious Permalink 
+	 Summary: 
+	 Amino acid sequence changed 
+ Frameshift 
+ Known disease mutation: ClinVar ID 2098481 (pathogenic) 
+ NMD 
+ Protein features (might be) affected 
+	 Model: complex_aae 
+	 Tree vote: 188|12 (del | benign) ? 
+	 Automatic classification due to ClinVar 
+	 Analysed issue 
+	 Analysis result 
+	 Phys. location chr8:42302206_42302207insA
+	 show variant in all transcripts &nbsp;&nbsp;&nbsp; IGV 
+ Gene symbol <a target="_blank"
+	href="https://www.genecascade.org/gd-cgi/results.cgi?genesymbol=SLC20A2">SLC20A2 
+ ExAC LOF metrics LOF: 0.86, misssense: 3.03, synonymous: 0.61 
+ Ensembl transcript ID ENST00000520262.1 
+ Genbank transcript ID NM_001257180 (exact from MANE) 
+ UniProt peptide Q08357 
+ Variant type Insertion 
+ Gene region CDS 
+ DNA changes c.687_688insT g.94863_94864insT 
+ AA changes V230Cfs*28 
+ Frameshift Yes 
+ Length of protein NMD 
+ Pathogenic variant (ClinVar) not provided pathogenic ClinVar 
+ Known variant Variant was not found in ExAC ,
+	 1000G , or gnomAD . dbSNP ID: rs2487297016 
+ Phylogenetic conservation PhyloP PhastCons 
+ (flanking) 5.25 1 (flanking) -0.934 0.162 ? 
+ Splice sites No abrogation of potential splice sites 
+ Distance from splice site N/A 
+ Kozak consensus sequence altered? No 
+ poly(A) signal N/A 
+ Protein conservation Species Match Gene AA Alignment Human&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M R R K I T G K L Q K E G A L S R V S D E S L S K V Q E A E S P V F K E L P G A K A N D D S T I P L T G A A G E T L G T S E G T S A G S H P R A A Y G R A L S M T H G S V K S P I S N G T F G F D G H T R S 
+ mutated&nbsp;&nbsp; no alignment&nbsp;&nbsp; &nbsp;&nbsp; n/a 
+ Ptroglodytes&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSPTRG00000020206 &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M R R K I T G K L Q K E G A L S R V S D E S L S K V Q E A E S P V F K E L P G A K A N D D S T I P L T G A A G E T S G T L E G 
+ Mmulatta&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSMMUG00000020186 &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M R R K I T G K L Q K E G A L S R V S D E S L S K V Q E A E S P V F K E L P G A K A N D D S T I P L T G A A G E T S G T S E G 
+ Fcatus&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSFCAG00000010077 &nbsp;&nbsp; 230 S F G V A L L F A L F V W L F V C P W M R R K I A G K L Q K E A A L S R V S D E S L S K I Q E V E S P V F K E L P G A K A N D D S T V P L T G S A G E P S G T S E G 
+ Mmusculus&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSMUSG00000037656 &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M K R K I A G R L E K E S A L S R A S D E S L R K V Q E A E S P G F K E L P G A K P S D D S A V P L T S L A G E A V G A S E G 
+ Ggallus&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSGALG00000038336 &nbsp;&nbsp; 230 S L G V S L V F A V L V W I F V C P W M K R K I E S R L K K D A A L S R I S D E S L D K I Q D E E T S V F K E L P G A K A S D E S S V P L T G S V T E A A G A S D T 
+ Trubripes&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSTRUG00000016698 &nbsp;&nbsp; 230 T L A E S L V C A G L V W V F V C P W M R R K I A S R L R K E Q A L S R I S D E V L D K I P E E E E E S P V F K E L P G A K G T D E A V V P L T A G S D R S T R D 
+ Drerio&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSDARG00000060796 &nbsp;&nbsp; 230 T L A G A L V C A G L V W I F V C P W M R R K I A S R L K K E H A L S R I S D E S L D K I P E E E E E A P V F K E L P G A K S S N D A V L P M T E E S T G E L N S 
+ Dmelanogaster&nbsp;&nbsp; partly conserved&nbsp;&nbsp; FBgn0260795 &nbsp;&nbsp; 232 S F G L S L L V A L L T Q L V V V P L Q R R K - - - - - - - - - - - - - - - - - - I A K R L R A E N P V K F N F E D S V E S S P S G S P K K Q R R P L S L - V S E G K - - 
+ Celegans&nbsp;&nbsp; no alignment&nbsp;&nbsp; WBGene00007141 &nbsp;&nbsp; n/a 
+ Xtropicalis&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSXETG00000009532 &nbsp;&nbsp; 143 S I G I A I I F A L I V W F F V C P W M K K K I A S R L K K E G A L S R I S E E S L D K I Q D E E T S V F K E L P G A K G N D E S A L P L T S S S T D A A V A S D S V S N G N - T R V P Y G R A A S M T N G S I R S P I 
+ Protein features Start (aa) End (aa) Feature Details &nbsp; 214 234 TRANSMEM Helical lost 214 234 TRANSMEM Helical lost 235 482 TOPO_DOM Cytoplasmic lost 235 482 TOPO_DOM Cytoplasmic lost 253 253 MOD_RES Phosphoserine lost 253 253 MOD_RES Phosphoserine lost 256 256 MOD_RES Phosphoserine lost 256 256 MOD_RES Phosphoserine lost 259 259 MOD_RES Phosphoserine lost 259 259 MOD_RES Phosphoserine lost 268 268 MOD_RES Phosphoserine lost 268 268 MOD_RES Phosphoserine lost 316 316 MOD_RES Phosphoserine lost 316 316 MOD_RES Phosphoserine lost 385 385 MOD_RES Phosphoserine lost 385 385 MOD_RES Phosphoserine lost 483 503 TRANSMEM Helical lost 483 503 TRANSMEM Helical lost 504 530 TOPO_DOM Extracellular lost 504 530 TOPO_DOM Extracellular lost 506 506 MUTAGEN D->N: Impairs phosphate transport; no effect on retroviral receptor function. lost 506 506 MUTAGEN D->N: Impairs phosphate transport; no effect on retroviral receptor function. lost 531 551 TRANSMEM Helical lost 531 551 TRANSMEM Helical lost 552 571 TOPO_DOM Cytoplasmic lost 552 571 TOPO_DOM Cytoplasmic lost 572 586 TRANSMEM Helical lost 572 586 TRANSMEM Helical lost 575 575 MUTAGEN E->Q: Abolishes phosphate but not sodium uptake; when associated with Q-55 and Q-91. lost 575 575 MUTAGEN E->D,K: Abolishes sodium-dependent phosphate transport; no effect on retroviral receptor function. lost 575 575 MUTAGEN E->D,K: Abolishes sodium-dependent phosphate transport; no effect on retroviral receptor function. lost 575 575 MUTAGEN E->Q: Abolishes phosphate but not sodium uptake; when associated with Q-55 and Q-91. lost 587 593 TOPO_DOM Extracellular lost 587 593 TOPO_DOM Extracellular lost 594 609 TRANSMEM Helical lost 594 609 TRANSMEM Helical lost 610 621 TOPO_DOM Cytoplasmic lost 610 621 TOPO_DOM Cytoplasmic lost 622 642 TRANSMEM Helical lost 622 642 TRANSMEM Helical lost 643 652 TOPO_DOM Extracellular lost 643 652 TOPO_DOM Extracellular lost 
+ AA sequence altered Yes 
+ Chromosome 8 
+ Strand -1 
+ Original gDNA sequence snippet CCCTCCTGTTCGCTTTTTTT GTGTGGCTCTTCGTGTGTCC 
+ Altered gDNA sequence snippet CCCTCCTGTTCGCTTTTTTT T GTGTGGCTCTTCGTGTGTCC 
+ Original cDNA sequence snippet CCCTCCTGTTCGCTTTTTTT GTGTGGCTCTTCGTGTGTCC 
+ Altered cDNA sequence snippet CCCTCCTGTTCGCTTTTTTT T GTGTGGCTCTTCGTGTGTCC 
+ Wildtype AA sequence MAMDEYLWMV ILGFIIAFIL AFSVGANDVA NSFGTAVGSG VVTLRQACIL ASIFETTGSV LLGAKVGETI RKGIIDVNLY NETVETLMAG EVSAMVGSAV WQLIASFLRL PISGTHCIVG STIGFSLVAI GTKGVQWMEL VKIVASWFIS PLLSGFMSGL LFVLIRIFIL KKEDPVPNGL RALPVFYAAT IAINVFSIMY TGAPVLGLVL PMWAIALISF GVALLFAFFV WLFVCPWMRR KITGKLQKEG ALSRVSDESL SKVQEAESPV FKELPGAKAN DDSTIPLTGA AGETLGTSEG TSAGSHPRAA YGRALSMTHG SVKSPISNGT FGFDGHTRSD GHVYHTVHKD SGLYKDLLHK IHIDRGPEEK PAQESNYRLL RRNNSYTCYT AAICGLPVHA TFRAADSSAP EDSEKLVGDT VSYSKKRLRY DSYSSYCNAV AEAEIEAEEG GVEMKLASEL ADPDQPREDP AEEEKEEKDA PEVHLLFHFL QVLTACFGSF AHGGNDVSNA IGPLVALWLI YKQGGVTQEA ATPVWLLFYG GVGICTGLWV WGRRVIQTMG KDLTPITPSS GFTIELASAF TVVIASNIGL PVSTTHCKVG SVVAVGWIRS RKAVDWRLFR NIFVAWFVTV PVAGLFSAAV MALLMYGILP YV* 
+ Mutated AA sequence MAMDEYLWMV ILGFIIAFIL AFSVGANDVA NSFGTAVGSG VVTLRQACIL ASIFETTGSV LLGAKVGETI RKGIIDVNLY NETVETLMAG EVSAMVGSAV WQLIASFLRL PISGTHCIVG STIGFSLVAI GTKGVQWMEL VKIVASWFIS PLLSGFMSGL LFVLIRIFIL KKEDPVPNGL RALPVFYAAT IAINVFSIMY TGAPVLGLVL PMWAIALISF GVALLFAFF C V A L R V S V D A E E N N R Q I T K R R C F I T S I * 
+ Position of stopcodon in wt / mu CDS 1959 / 771 
+ Position (AA) of stopcodon in wt / mu AA sequence 653 / 257 
+ Position of stopcodon in wt / mu cDNA 2653 / 1465 
+ Position of start ATG in wt / mu cDNA 695 / 695 
+ Last intron/exon boundary 2488 
+ Theoretical NMD boundary in CDS 1743 
+ Length of CDS 1959 
+ Coding sequence (CDS) position 687 / 688 
+ cDNA position 1381 / 1382 
+ gDNA position 94863 / 94864 
+ Chromosomal position 42302206 / 42302207 
+ Speed 0.16 s 
+	All positions are in basepairs (bp) if not explicitly stated differently. cDNA/gDNA/chromosomal position: Ins/del are shown as 'last normal base / first normal base'. 
+	AA/aa: amino acid; CDS: coding sequence; mu: mutated; NMD: nonsense-mediated mRNA decay; nt: nucleotide; wt: wildtype; TGP: 1000 Genomes Project 
+	 Back to summary table 
+ MutationTaster - Results 
+ mutation t @ sting 
+ 	 Variant: 842302206CCA_1_ENST00000342228 Back to summary table 
+	 Prediction: Deleterious Permalink 
+	 Summary: 
+	 Amino acid sequence changed 
+ Frameshift 
+ Known disease mutation: ClinVar ID 2098481 (pathogenic) 
+ NMD 
+ Protein features (might be) affected 
+	 Model: complex_aae 
+	 Tree vote: 188|12 (del | benign) ? 
+	 Automatic classification due to ClinVar 
+	 Analysed issue 
+	 Analysis result 
+	 Phys. location chr8:42302206_42302207insA
+	 show variant in all transcripts &nbsp;&nbsp;&nbsp; IGV 
+ Gene symbol <a target="_blank"
+	href="https://www.genecascade.org/gd-cgi/results.cgi?genesymbol=SLC20A2">SLC20A2 
+ ExAC LOF metrics LOF: 0.86, misssense: 3.03, synonymous: 0.61 
+ Ensembl transcript ID ENST00000342228.3 
+ Genbank transcript ID NM_006749 (by similarity) 
+ UniProt peptide Q08357 
+ Variant type Insertion 
+ Gene region CDS 
+ DNA changes c.687_688insT g.94863_94864insT 
+ AA changes V230Cfs*28 
+ Frameshift Yes 
+ Length of protein NMD 
+ Pathogenic variant (ClinVar) not provided pathogenic ClinVar 
+ Known variant Variant was not found in ExAC ,
+	 1000G , or gnomAD . dbSNP ID: rs2487297016 
+ Phylogenetic conservation PhyloP PhastCons 
+ (flanking) 5.25 1 (flanking) -0.934 0.162 ? 
+ Splice sites No abrogation of potential splice sites 
+ Distance from splice site N/A 
+ Kozak consensus sequence altered? No 
+ poly(A) signal N/A 
+ Protein conservation Species Match Gene AA Alignment Human&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M R R K I T G K L Q K E G A L S R V S D E S L S K V Q E A E S P V F K E L P G A K A N D D S T I P L T G A A G E T L G T S E G T S A G S H P R A A Y G R A L S M T H G S V K S P I S N G T F G F D G H T R S 
+ mutated&nbsp;&nbsp; no alignment&nbsp;&nbsp; &nbsp;&nbsp; n/a 
+ Ptroglodytes&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSPTRG00000020206 &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M R R K I T G K L Q K E G A L S R V S D E S L S K V Q E A E S P V F K E L P G A K A N D D S T I P L T G A A G E T S G T L E G 
+ Mmulatta&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSMMUG00000020186 &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M R R K I T G K L Q K E G A L S R V S D E S L S K V Q E A E S P V F K E L P G A K A N D D S T I P L T G A A G E T S G T S E G 
+ Fcatus&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSFCAG00000010077 &nbsp;&nbsp; 230 S F G V A L L F A L F V W L F V C P W M R R K I A G K L Q K E A A L S R V S D E S L S K I Q E V E S P V F K E L P G A K A N D D S T V P L T G S A G E P S G T S E G 
+ Mmusculus&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSMUSG00000037656 &nbsp;&nbsp; 230 S F G V A L L F A F F V W L F V C P W M K R K I A G R L E K E S A L S R A S D E S L R K V Q E A E S P G F K E L P G A K P S D D S A V P L T S L A G E A V G A S E G 
+ Ggallus&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSGALG00000038336 &nbsp;&nbsp; 230 S L G V S L V F A V L V W I F V C P W M K R K I E S R L K K D A A L S R I S D E S L D K I Q D E E T S V F K E L P G A K A S D E S S V P L T G S V T E A A G A S D T 
+ Trubripes&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSTRUG00000016698 &nbsp;&nbsp; 230 T L A E S L V C A G L V W V F V C P W M R R K I A S R L R K E Q A L S R I S D E V L D K I P E E E E E S P V F K E L P G A K G T D E A V V P L T A G S D R S T R D 
+ Drerio&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSDARG00000060796 &nbsp;&nbsp; 230 T L A G A L V C A G L V W I F V C P W M R R K I A S R L K K E H A L S R I S D E S L D K I P E E E E E A P V F K E L P G A K S S N D A V L P M T E E S T G E L N S 
+ Dmelanogaster&nbsp;&nbsp; partly conserved&nbsp;&nbsp; FBgn0260795 &nbsp;&nbsp; 232 S F G L S L L V A L L T Q L V V V P L Q R R K - - - - - - - - - - - - - - - - - - I A K R L R A E N P V K F N F E D S V E S S P S G S P K K Q R R P L S L - V S E G K - - 
+ Celegans&nbsp;&nbsp; no alignment&nbsp;&nbsp; WBGene00007141 &nbsp;&nbsp; n/a 
+ Xtropicalis&nbsp;&nbsp; partly conserved&nbsp;&nbsp; ENSXETG00000009532 &nbsp;&nbsp; 143 S I G I A I I F A L I V W F F V C P W M K K K I A S R L K K E G A L S R I S E E S L D K I Q D E E T S V F K E L P G A K G N D E S A L P L T S S S T D A A V A S D S V S N G N - T R V P Y G R A A S M T N G S I R S P I 
+ Protein features Start (aa) End (aa) Feature Details &nbsp; 214 234 TRANSMEM Helical lost 214 234 TRANSMEM Helical lost 235 482 TOPO_DOM Cytoplasmic lost 235 482 TOPO_DOM Cytoplasmic lost 253 253 MOD_RES Phosphoserine lost 253 253 MOD_RES Phosphoserine lost 256 256 MOD_RES Phosphoserine lost 256 256 MOD_RES Phosphoserine lost 259 259 MOD_RES Phosphoserine lost 259 259 MOD_RES Phosphoserine lost 268 268 MOD_RES Phosphoserine lost 268 268 MOD_RES Phosphoserine lost 316 316 MOD_RES Phosphoserine lost 316 316 MOD_RES Phosphoserine lost 385 385 MOD_RES Phosphoserine lost 385 385 MOD_RES Phosphoserine lost 483 503 TRANSMEM Helical lost 483 503 TRANSMEM Helical lost 504 530 TOPO_DOM Extracellular lost 504 530 TOPO_DOM Extracellular lost 506 506 MUTAGEN D->N: Impairs phosphate transport; no effect on retroviral receptor function. lost 506 506 MUTAGEN D->N: Impairs phosphate transport; no effect on retroviral receptor function. lost 531 551 TRANSMEM Helical lost 531 551 TRANSMEM Helical lost 552 571 TOPO_DOM Cytoplasmic lost 552 571 TOPO_DOM Cytoplasmic lost 572 586 TRANSMEM Helical lost 572 586 TRANSMEM Helical lost 575 575 MUTAGEN E->Q: Abolishes phosphate but not sodium uptake; when associated with Q-55 and Q-91. lost 575 575 MUTAGEN E->D,K: Abolishes sodium-dependent phosphate transport; no effect on retroviral receptor function. lost 575 575 MUTAGEN E->Q: Abolishes phosphate but not sodium uptake; when associated with Q-55 and Q-91. lost 575 575 MUTAGEN E->D,K: Abolishes sodium-dependent phosphate transport; no effect on retroviral receptor function. lost 587 593 TOPO_DOM Extracellular lost 587 593 TOPO_DOM Extracellular lost 594 609 TRANSMEM Helical lost 594 609 TRANSMEM Helical lost 610 621 TOPO_DOM Cytoplasmic lost 610 621 TOPO_DOM Cytoplasmic lost 622 642 TRANSMEM Helical lost 622 642 TRANSMEM Helical lost 643 652 TOPO_DOM Extracellular lost 643 652 TOPO_DOM Extracellular lost 
+ AA sequence altered Yes 
+ Chromosome 8 
+ Strand -1 
+ Original gDNA sequence snippet CCCTCCTGTTCGCTTTTTTT GTGTGGCTCTTCGTGTGTCC 
+ Altered gDNA sequence snippet CCCTCCTGTTCGCTTTTTTT T GTGTGGCTCTTCGTGTGTCC 
+ Original cDNA sequence snippet CCCTCCTGTTCGCTTTTTTT GTGTGGCTCTTCGTGTGTCC 
+ Altered cDNA sequence snippet CCCTCCTGTTCGCTTTTTTT T GTGTGGCTCTTCGTGTGTCC 
+ Wildtype AA sequence MAMDEYLWMV ILGFIIAFIL AFSVGANDVA NSFGTAVGSG VVTLRQACIL ASIFETTGSV LLGAKVGETI RKGIIDVNLY NETVETLMAG EVSAMVGSAV WQLIASFLRL PISGTHCIVG STIGFSLVAI GTKGVQWMEL VKIVASWFIS PLLSGFMSGL LFVLIRIFIL KKEDPVPNGL RALPVFYAAT IAINVFSIMY TGAPVLGLVL PMWAIALISF GVALLFAFFV WLFVCPWMRR KITGKLQKEG ALSRVSDESL SKVQEAESPV FKELPGAKAN DDSTIPLTGA AGETLGTSEG TSAGSHPRAA YGRALSMTHG SVKSPISNGT FGFDGHTRSD GHVYHTVHKD SGLYKDLLHK IHIDRGPEEK PAQESNYRLL RRNNSYTCYT AAICGLPVHA TFRAADSSAP EDSEKLVGDT VSYSKKRLRY DSYSSYCNAV AEAEIEAEEG GVEMKLASEL ADPDQPREDP AEEEKEEKDA PEVHLLFHFL QVLTACFGSF AHGGNDVSNA IGPLVALWLI YKQGGVTQEA ATPVWLLFYG GVGICTGLWV WGRRVIQTMG KDLTPITPSS GFTIELASAF TVVIASNIGL PVSTTHCKVG SVVAVGWIRS RKAVDWRLFR NIFVAWFVTV PVAGLFSAAV MALLMYGILP YV* 
+ Mutated AA sequence MAMDEYLWMV ILGFIIAFIL AFSVGANDVA NSFGTAVGSG VVTLRQACIL ASIFETTGSV LLGAKVGETI RKGIIDVNLY NETVETLMAG EVSAMVGSAV WQLIASFLRL PISGTHCIVG STIGFSLVAI GTKGVQWMEL VKIVASWFIS PLLSGFMSGL LFVLIRIFIL KKEDPVPNGL RALPVFYAAT IAINVFSIMY TGAPVLGLVL PMWAIALISF GVALLFAFF C V A L R V S V D A E E N N R Q I T K R R C F I T S I * 
+ Position of stopcodon in wt / mu CDS 1959 / 771 
+ Position (AA) of stopcodon in wt / mu AA sequence 653 / 257 
+ Position of stopcodon in wt / mu cDNA 2329 / 1141 
+ Position of start ATG in wt / mu cDNA 371 / 371 
+ Last intron/exon boundary 2164 
+ Theoretical NMD boundary in CDS 1743 
+ Length of CDS 1959 
+ Coding sequence (CDS) position 687 / 688 
+ cDNA position 1057 / 1058 
+ gDNA position 94863 / 94864 
+ Chromosomal position 42302206 / 42302207 
+ Speed 0.17 s 
+	All positions are in basepairs (bp) if not explicitly stated differently. cDNA/gDNA/chromosomal position: Ins/del are shown as 'last normal base / first normal base'. 
+	AA/aa: amino acid; CDS: coding sequence; mu: mutated; NMD: nonsense-mediated mRNA decay; nt: nucleotide; wt: wildtype; TGP: 1000 Genomes Project 
+	 Back to summary table 
+ [].forEach.call(document.querySelectorAll(".top[name=transcript]"), function (e) { e.classList.add("dnone");}); 

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "In silico analysis of SLC20A2 c.687dupT (p.Val230CysfsTer28): code and raw outputs"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+authors:
+  - family-names: "Ozkan"
+    given-names: "Ramazan"
+    affiliation: "Middle East Technical University (METU), Department of Biological Sciences, Ankara, Türkiye"
+  - family-names: "Kiris"
+    given-names: "Erkan"
+    affiliation: "Middle East Technical University (METU), Department of Biological Sciences, Ankara, Türkiye"
+# doi: <ZENODO DOI>  (add after the Zenodo record is created)
+preferred-citation:
+  type: article
+  title: "Nonsense-Mediated Decay Drives SLC20A2 Haploinsufficiency in Patient-Derived iPSC, NPC, and Astrocyte Models of Primary Familial Brain Calcification"
+  status: submitted
+  authors:
+
+    - family-names: "Gul"
+      given-names: "Nazlı"
+    - family-names: "Begentas"
+      given-names: "Onur Can"
+    - family-names: "Ozkan"
+      given-names: "Ramazan"
+    - family-names: "Kavakli"
+      given-names: "Ebru"
+    - family-names: "Besarat"
+      given-names: "Peri"
+    - family-names: "Ezgin"
+      given-names: "Sena"
+    - family-names: "Koc"
+      given-names: "Dilara"
+    - family-names: "Temel"
+      given-names: "Musa"
+    - family-names: "Tokcaer Bora"
+      given-names: "Hatice Ayse"
+    - family-names: "Kayali Sendur"
+      given-names: "Nuriye"
+    - family-names: "Can"
+      given-names: "Tolga"
+    - family-names: "Kiris"
+      given-names: "Erkan"

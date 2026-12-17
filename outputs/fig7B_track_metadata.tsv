@@ -1,0 +1,4 @@
+panel_row	track_name	biosample
+Brain tissue	UBERON:0000955_polyA plus RNA-seq-encode-paired-ended	brain
+Astrocyte	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-paired-ended	brain astrocyte
+Endothelial cell	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-paired-ended	brain endothelial cell

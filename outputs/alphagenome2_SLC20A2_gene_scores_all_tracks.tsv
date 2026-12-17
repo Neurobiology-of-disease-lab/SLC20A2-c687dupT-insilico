@@ -1,0 +1,224 @@
+condition	scorer	track	score
+brain	PolyadenylationScorer()	UBERON:0000955_polyA plus RNA-seq-encode-paired-ended	0.0120156109333038
+brain	PolyadenylationScorer()	UBERON:0000955_polyA plus RNA-seq-encode-single-ended	0.00987268704921
+brain	PolyadenylationScorer()	UBERON:0000955_total RNA-seq-encode-paired-ended	0.0099586015567183
+brain	PolyadenylationScorer()	UBERON:0000955_total RNA-seq-encode-single-ended	0.0123142236843705
+brain	PolyadenylationScorer()	UBERON:0000955_polyA plus RNA-seq-encode-paired-ended	0.0056753107346594
+brain	PolyadenylationScorer()	UBERON:0000955_polyA plus RNA-seq-encode-single-ended	0.0053523853421211
+brain	PolyadenylationScorer()	UBERON:0000955_total RNA-seq-encode-paired-ended	0.0049716318026185
+brain	PolyadenylationScorer()	UBERON:0000955_total RNA-seq-encode-single-ended	0.0039849188178777
+brain	PolyadenylationScorer()	UBERON:0000955_polyA plus RNA-seq-encode-paired-ended	0.0030659225303679
+brain	PolyadenylationScorer()	UBERON:0000955_polyA plus RNA-seq-encode-single-ended	0.0024982318282127
+brain	PolyadenylationScorer()	UBERON:0000955_polyA plus RNA-seq-gtex-paired-ended	0.003958964254707
+brain	PolyadenylationScorer()	UBERON:0000955_total RNA-seq-encode-paired-ended	0.0028853986877948
+brain	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_polyA plus RNA-seq-encode-paired-ended	-0.0142319202423095
+brain	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_polyA plus RNA-seq-encode-single-ended	-0.0161895751953125
+brain	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_total RNA-seq-encode-paired-ended	-0.0098398923873901
+brain	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_total RNA-seq-encode-single-ended	-0.009134292602539
+brain	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_polyA plus RNA-seq-gtex-paired-ended	-0.008299708366394
+brain	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_polyA plus RNA-seq-encode-paired-ended	0.4866492748260498
+brain	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_polyA plus RNA-seq-encode-single-ended	0.0677035003900528
+brain	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_total RNA-seq-encode-paired-ended	0.3039787411689758
+brain	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_total RNA-seq-encode-single-ended	0.2897264063358307
+brain	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_polyA plus RNA-seq-gtex-paired-ended	0.3823257982730865
+brain	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_EasySci-easy_sci-nuclear	0.0002541542053222
+brain	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_SHARE-seq-share_seq-nuclear	-0.0002930164337158
+brain	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_SPLIT-seq-star_solo-nuclear	0.0009410381317138
+brain	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_scRNA-seq 10X 3-cellranger-cell	0.0068221092224121
+brain	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_scRNA-seq 10X 3-cellranger-nuclear	-0.0006871223449707
+brain	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_scRNA-seq 10X 3-star_solo-nuclear	0.0010733604431152
+brain	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_scRNA-seq 10X 5-cellranger-cell	0.0074050426483154
+brain	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_EasySci-easy_sci-nuclear	3.3121917247772217
+brain	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_SHARE-seq-share_seq-nuclear	3.2156336307525635
+brain	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_SPLIT-seq-star_solo-nuclear	3.289310932159424
+brain	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_scRNA-seq 10X 3-cellranger-cell	2.5251970291137695
+brain	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_scRNA-seq 10X 3-cellranger-nuclear	3.291123867034912
+brain	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_scRNA-seq 10X 3-star_solo-nuclear	3.319119453430176
+brain	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_scRNA-seq 10X 5-cellranger-cell	2.473560571670532
+brain	SpliceJunctionScorer()	UBERON:0000955_polyA plus RNA-seq-encode	0.0721435546875
+brain	SpliceJunctionScorer()	UBERON:0000955_polyA plus RNA-seq-gtex	0.0694580078125
+brain	SpliceJunctionScorer()	UBERON:0000955_total RNA-seq-encode	0.07110595703125
+brain	GeneMaskSplicingScorer(requested_output=SPLICE_SITES, width=None)	UBERON:0000955_donor	0.0087272524833679
+brain	GeneMaskSplicingScorer(requested_output=SPLICE_SITES, width=None)	UBERON:0000955_acceptor	0.0037564635276794
+brain	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_polyA plus RNA-seq-encode	0.0092114210128784
+brain	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_polyA plus RNA-seq-gtex	0.0069614499807357
+brain	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_total RNA-seq-encode	0.0082558691501617
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-paired-ended	0.001665721880272
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-single-ended	0.0030385192949324
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_total RNA-seq-encode-paired-ended	0.0021389096509665
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_total RNA-seq-encode-single-ended	0.0026107407175004
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-paired-ended	0.0032400048803538
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-single-ended	0.0021624097134917
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_total RNA-seq-encode-paired-ended	0.003964914008975
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_total RNA-seq-encode-single-ended	0.0039630169048905
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-paired-ended	0.0023230330552905
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-single-ended	0.0026727628428488
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_polyA plus RNA-seq-gtex-paired-ended	0.0017865436384454
+brain endothelial cell	PolyadenylationScorer()	UBERON:0000955_CL:0000115_total RNA-seq-encode-paired-ended	0.002679310273379
+brain endothelial cell	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-paired-ended	-0.0071723461151123
+brain endothelial cell	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-single-ended	-0.004561424255371
+brain endothelial cell	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000115_total RNA-seq-encode-paired-ended	-0.0046908855438232
+brain endothelial cell	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000115_total RNA-seq-encode-single-ended	-0.0054235458374023
+brain endothelial cell	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000115_polyA plus RNA-seq-gtex-paired-ended	-0.0049941539764404
+brain endothelial cell	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-paired-ended	0.0484257340431213
+brain endothelial cell	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode-single-ended	0.0150595558807253
+brain endothelial cell	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000115_total RNA-seq-encode-paired-ended	0.0580333843827247
+brain endothelial cell	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000115_total RNA-seq-encode-single-ended	0.0597638934850692
+brain endothelial cell	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000115_polyA plus RNA-seq-gtex-paired-ended	0.0773463547229766
+brain endothelial cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000115_EasySci-easy_sci-nuclear	0.0053076744079589
+brain endothelial cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000115_SHARE-seq-share_seq-nuclear	0.0038540363311767
+brain endothelial cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000115_SPLIT-seq-star_solo-nuclear	0.0061120986938476
+brain endothelial cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000115_scRNA-seq 10X 3-cellranger-cell	0.0052971839904785
+brain endothelial cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000115_scRNA-seq 10X 3-cellranger-nuclear	0.0057916641235351
+brain endothelial cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000115_scRNA-seq 10X 3-star_solo-nuclear	0.0060381889343261
+brain endothelial cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000115_scRNA-seq 10X 5-cellranger-cell	0.0057020187377929
+brain endothelial cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000115_EasySci-easy_sci-nuclear	3.720991611480713
+brain endothelial cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000115_SHARE-seq-share_seq-nuclear	3.6017792224884033
+brain endothelial cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000115_SPLIT-seq-star_solo-nuclear	3.675073146820069
+brain endothelial cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000115_scRNA-seq 10X 3-cellranger-cell	3.1573147773742676
+brain endothelial cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000115_scRNA-seq 10X 3-cellranger-nuclear	3.7687888145446777
+brain endothelial cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000115_scRNA-seq 10X 3-star_solo-nuclear	3.683763027191162
+brain endothelial cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000115_scRNA-seq 10X 5-cellranger-cell	2.6788344383239746
+brain endothelial cell	SpliceJunctionScorer()	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode	0.0853271484375
+brain endothelial cell	SpliceJunctionScorer()	UBERON:0000955_CL:0000115_polyA plus RNA-seq-gtex	0.08465576171875
+brain endothelial cell	SpliceJunctionScorer()	UBERON:0000955_CL:0000115_total RNA-seq-encode	0.08319091796875
+brain endothelial cell	GeneMaskSplicingScorer(requested_output=SPLICE_SITES, width=None)	UBERON:0000955_CL:0000115_donor	0.0002985845785588
+brain endothelial cell	GeneMaskSplicingScorer(requested_output=SPLICE_SITES, width=None)	UBERON:0000955_CL:0000115_acceptor	0.0003863759338855
+brain endothelial cell	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:0000115_polyA plus RNA-seq-encode	0.0004436019808053
+brain endothelial cell	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:0000115_polyA plus RNA-seq-gtex	0.0015454571694135
+brain endothelial cell	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:0000115_total RNA-seq-encode	0.0002452011685818
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-paired-ended	0.0062228348106145
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-single-ended	0.0058606737293303
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_total RNA-seq-encode-paired-ended	0.0056039914488792
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_total RNA-seq-encode-single-ended	0.0046359235420823
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-paired-ended	0.0039024860598146
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-single-ended	0.0042725219391286
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_total RNA-seq-encode-paired-ended	0.0050804452039301
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_total RNA-seq-encode-single-ended	0.0017721652984619
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-paired-ended	0.0036716822069138
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-single-ended	0.0034284170251339
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_polyA plus RNA-seq-gtex-paired-ended	0.0022437097504734
+brain astrocyte	PolyadenylationScorer()	UBERON:0000955_CL:0000127_total RNA-seq-encode-paired-ended	0.0031969132833182
+brain astrocyte	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-paired-ended	-0.0051419138908386
+brain astrocyte	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-single-ended	-0.0067334175109863
+brain astrocyte	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000127_total RNA-seq-encode-paired-ended	-0.0033508241176605
+brain astrocyte	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000127_total RNA-seq-encode-single-ended	-0.0032712221145629
+brain astrocyte	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000127_polyA plus RNA-seq-gtex-paired-ended	-0.0038095712661743
+brain astrocyte	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-paired-ended	0.4661024510860443
+brain astrocyte	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode-single-ended	0.0250649135559797
+brain astrocyte	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000127_total RNA-seq-encode-paired-ended	0.6789141893386841
+brain astrocyte	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000127_total RNA-seq-encode-single-ended	0.4174546599388122
+brain astrocyte	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000127_polyA plus RNA-seq-gtex-paired-ended	0.3531399071216583
+brain astrocyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000127_EasySci-easy_sci-nuclear	-0.0010738372802734
+brain astrocyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000127_SHARE-seq-share_seq-nuclear	0.0004041194915771
+brain astrocyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000127_SPLIT-seq-star_solo-nuclear	-0.0014586448669433
+brain astrocyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000127_scRNA-seq 10X 3-cellranger-cell	0.0001881122589111
+brain astrocyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000127_scRNA-seq 10X 3-cellranger-nuclear	-0.0014781951904296
+brain astrocyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000127_scRNA-seq 10X 3-star_solo-nuclear	-0.002065896987915
+brain astrocyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000127_scRNA-seq 10X 5-cellranger-cell	0.0017335414886474
+brain astrocyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000127_EasySci-easy_sci-nuclear	3.91575288772583
+brain astrocyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000127_SHARE-seq-share_seq-nuclear	3.849961042404175
+brain astrocyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000127_SPLIT-seq-star_solo-nuclear	4.002491474151611
+brain astrocyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000127_scRNA-seq 10X 3-cellranger-cell	3.0738635063171387
+brain astrocyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000127_scRNA-seq 10X 3-cellranger-nuclear	3.8138985633850098
+brain astrocyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000127_scRNA-seq 10X 3-star_solo-nuclear	3.7355573177337646
+brain astrocyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000127_scRNA-seq 10X 5-cellranger-cell	2.7102694511413574
+brain astrocyte	SpliceJunctionScorer()	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode	0.10516357421875
+brain astrocyte	SpliceJunctionScorer()	UBERON:0000955_CL:0000127_polyA plus RNA-seq-gtex	0.1041259765625
+brain astrocyte	SpliceJunctionScorer()	UBERON:0000955_CL:0000127_total RNA-seq-encode	0.1038818359375
+brain astrocyte	GeneMaskSplicingScorer(requested_output=SPLICE_SITES, width=None)	UBERON:0000955_CL:0000127_donor	0.0046716034412384
+brain astrocyte	GeneMaskSplicingScorer(requested_output=SPLICE_SITES, width=None)	UBERON:0000955_CL:0000127_acceptor	0.0058793425559997
+brain astrocyte	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:0000127_polyA plus RNA-seq-encode	0.0051605701446533
+brain astrocyte	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:0000127_polyA plus RNA-seq-gtex	0.0058797001838684
+brain astrocyte	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:0000127_total RNA-seq-encode	0.0051362514495849
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode-paired-ended	0.0111620659008622
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode-single-ended	0.0028150156140327
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_total RNA-seq-encode-paired-ended	0.00773940468207
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_total RNA-seq-encode-single-ended	0.0054703587666153
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode-paired-ended	0.0031390495132654
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode-single-ended	0.0048940549604594
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_total RNA-seq-encode-paired-ended	0.002446784870699
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_total RNA-seq-encode-single-ended	0.0027959626168012
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode-paired-ended	0.0038170882035046
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode-single-ended	0.002427898813039
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-gtex-paired-ended	0.003820861922577
+brain smooth muscle cell	PolyadenylationScorer()	UBERON:0000955_CL:0000192_total RNA-seq-encode-paired-ended	0.0038318396545946
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode-paired-ended	0.0068542957305908
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode-single-ended	0.0042016506195068
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000192_total RNA-seq-encode-paired-ended	0.0043163299560546
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000192_total RNA-seq-encode-single-ended	0.0044317245483398
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:0000192_polyA plus RNA-seq-gtex-paired-ended	0.0080640316009521
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode-paired-ended	0.0704178884625434
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode-single-ended	0.0203909594565629
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000192_total RNA-seq-encode-paired-ended	0.0915991216897964
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000192_total RNA-seq-encode-single-ended	0.096571646630764
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:0000192_polyA plus RNA-seq-gtex-paired-ended	0.1127656772732734
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000192_EasySci-easy_sci-nuclear	0.0004076957702636
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000192_SHARE-seq-share_seq-nuclear	0.0026545524597167
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000192_SPLIT-seq-star_solo-nuclear	0.0009050369262695
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000192_scRNA-seq 10X 3-cellranger-cell	0.00433349609375
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000192_scRNA-seq 10X 3-cellranger-nuclear	0.0001239776611328
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000192_scRNA-seq 10X 3-star_solo-nuclear	-0.0001640319824218
+brain smooth muscle cell	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:0000192_scRNA-seq 10X 5-cellranger-cell	0.0064661502838134
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000192_EasySci-easy_sci-nuclear	4.223074436187744
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000192_SHARE-seq-share_seq-nuclear	4.150582790374756
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000192_SPLIT-seq-star_solo-nuclear	4.135233402252197
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000192_scRNA-seq 10X 3-cellranger-cell	3.304452419281006
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000192_scRNA-seq 10X 3-cellranger-nuclear	4.164404392242432
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000192_scRNA-seq 10X 3-star_solo-nuclear	4.086058616638184
+brain smooth muscle cell	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:0000192_scRNA-seq 10X 5-cellranger-cell	2.9915904998779297
+brain smooth muscle cell	SpliceJunctionScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode	0.2239990234375
+brain smooth muscle cell	SpliceJunctionScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-gtex	0.220458984375
+brain smooth muscle cell	SpliceJunctionScorer()	UBERON:0000955_CL:0000192_total RNA-seq-encode	0.2171630859375
+brain smooth muscle cell	SpliceJunctionScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode	0.2236328125
+brain smooth muscle cell	SpliceJunctionScorer()	UBERON:0000955_CL:0000192_polyA plus RNA-seq-gtex	0.22412109375
+brain smooth muscle cell	SpliceJunctionScorer()	UBERON:0000955_CL:0000192_total RNA-seq-encode	0.22021484375
+brain smooth muscle cell	GeneMaskSplicingScorer(requested_output=SPLICE_SITES, width=None)	UBERON:0000955_CL:0000192_donor	0.0047721434384584
+brain smooth muscle cell	GeneMaskSplicingScorer(requested_output=SPLICE_SITES, width=None)	UBERON:0000955_CL:0000192_acceptor	0.0014465814456343
+brain smooth muscle cell	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:0000192_polyA plus RNA-seq-encode	0.0024691205471754
+brain smooth muscle cell	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:0000192_polyA plus RNA-seq-gtex	0.0031698308885097
+brain smooth muscle cell	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:0000192_total RNA-seq-encode	0.0021283216774463
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode-paired-ended	0.0052916486747562
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode-single-ended	0.0018063462339341
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_total RNA-seq-encode-paired-ended	0.0037196569610387
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_total RNA-seq-encode-single-ended	0.0045529282651841
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode-paired-ended	0.0045496579259634
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode-single-ended	0.0050838105380535
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_total RNA-seq-encode-paired-ended	0.0038072115276008
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_total RNA-seq-encode-single-ended	0.0032626716420054
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode-paired-ended	0.0047319428995251
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode-single-ended	0.0043608406558632
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_polyA plus RNA-seq-gtex-paired-ended	0.0043498007580637
+brain pericyte	PolyadenylationScorer()	UBERON:0000955_CL:2000043_total RNA-seq-encode-paired-ended	0.0038054010365158
+brain pericyte	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode-paired-ended	-0.0174115896224975
+brain pericyte	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode-single-ended	-0.012397289276123
+brain pericyte	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:2000043_total RNA-seq-encode-paired-ended	-0.0111126899719238
+brain pericyte	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:2000043_total RNA-seq-encode-single-ended	-0.0109487771987915
+brain pericyte	GeneMaskLFCScorer(requested_output=RNA_SEQ, aggregation_type=DIFF_MEAN	UBERON:0000955_CL:2000043_polyA plus RNA-seq-gtex-paired-ended	-0.0150554180145263
+brain pericyte	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode-paired-ended	0.1474809199571609
+brain pericyte	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode-single-ended	0.0220456775277853
+brain pericyte	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:2000043_total RNA-seq-encode-paired-ended	0.141342207789421
+brain pericyte	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:2000043_total RNA-seq-encode-single-ended	0.1500578671693802
+brain pericyte	GeneMaskActiveScorer(requested_output=RNA_SEQ)	UBERON:0000955_CL:2000043_polyA plus RNA-seq-gtex-paired-ended	0.1921599209308624
+brain pericyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:2000043_EasySci-easy_sci-nuclear	0.0002787113189697
+brain pericyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:2000043_SHARE-seq-share_seq-nuclear	0.0009558200836181
+brain pericyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:2000043_SPLIT-seq-star_solo-nuclear	-8.130073547363281e-05
+brain pericyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:2000043_scRNA-seq 10X 3-cellranger-cell	0.0057535171508789
+brain pericyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:2000043_scRNA-seq 10X 3-cellranger-nuclear	0.0004198551177978
+brain pericyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:2000043_scRNA-seq 10X 3-star_solo-nuclear	5.245208740234375e-06
+brain pericyte	GeneMaskLFCScorer(requested_output=SC_GENE_EXPRESSION, aggregation_typ	UBERON:0000955_CL:2000043_scRNA-seq 10X 5-cellranger-cell	0.0086066722869873
+brain pericyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:2000043_EasySci-easy_sci-nuclear	3.938856363296509
+brain pericyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:2000043_SHARE-seq-share_seq-nuclear	3.829439640045166
+brain pericyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:2000043_SPLIT-seq-star_solo-nuclear	3.868630409240722
+brain pericyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:2000043_scRNA-seq 10X 3-cellranger-cell	3.1042990684509277
+brain pericyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:2000043_scRNA-seq 10X 3-cellranger-nuclear	3.825704574584961
+brain pericyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:2000043_scRNA-seq 10X 3-star_solo-nuclear	3.7180159091949463
+brain pericyte	GeneMaskActiveScorer(requested_output=SC_GENE_EXPRESSION)	UBERON:0000955_CL:2000043_scRNA-seq 10X 5-cellranger-cell	2.749114751815796
+brain pericyte	SpliceJunctionScorer()	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode	0.152587890625
+brain pericyte	SpliceJunctionScorer()	UBERON:0000955_CL:2000043_polyA plus RNA-seq-gtex	0.153076171875
+brain pericyte	SpliceJunctionScorer()	UBERON:0000955_CL:2000043_total RNA-seq-encode	0.150634765625
+brain pericyte	GeneMaskSplicingScorer(requested_output=SPLICE_SITES, width=None)	UBERON:0000955_CL:2000043_donor	0.0306305438280105
+brain pericyte	GeneMaskSplicingScorer(requested_output=SPLICE_SITES, width=None)	UBERON:0000955_CL:2000043_acceptor	0.0127199739217758
+brain pericyte	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:2000043_polyA plus RNA-seq-encode	0.0262280851602554
+brain pericyte	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:2000043_polyA plus RNA-seq-gtex	0.0339433848857879
+brain pericyte	GeneMaskSplicingScorer(requested_output=SPLICE_SITE_USAGE, width=None)	UBERON:0000955_CL:2000043_total RNA-seq-encode	0.0259607136249542

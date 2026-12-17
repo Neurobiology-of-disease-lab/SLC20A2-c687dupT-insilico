@@ -1,0 +1,41 @@
+condition	scorer_short	n_tracks	min	max	mean
+brain	GeneMaskActiveScorer RNA_SEQ	5	0.0677	0.4866	0.3061
+brain	GeneMaskActiveScorer SC_GENE_EXPRESSION	7	2.4736	3.3191	3.0609
+brain	GeneMaskLFCScorer RNA_SEQ	5	-0.0162	-0.0083	-0.0115
+brain	GeneMaskLFCScorer SC_GENE_EXPRESSION	7	-0.0007	0.0074	0.0022
+brain	GeneMaskSplicingScorer SPLICE_SITES	2	0.0038	0.0087	0.0062
+brain	GeneMaskSplicingScorer SPLICE_SITE_USAGE	3	0.007	0.0092	0.0081
+brain	PolyadenylationScorer 	12	0.0025	0.0123	0.0064
+brain	SpliceJunctionScorer 	3	0.0695	0.0721	0.0709
+brain astrocyte	GeneMaskActiveScorer RNA_SEQ	5	0.0251	0.6789	0.3881
+brain astrocyte	GeneMaskActiveScorer SC_GENE_EXPRESSION	7	2.7103	4.0025	3.586
+brain astrocyte	GeneMaskLFCScorer RNA_SEQ	5	-0.0067	-0.0033	-0.0045
+brain astrocyte	GeneMaskLFCScorer SC_GENE_EXPRESSION	7	-0.0021	0.0017	-0.0005
+brain astrocyte	GeneMaskSplicingScorer SPLICE_SITES	2	0.0047	0.0059	0.0053
+brain astrocyte	GeneMaskSplicingScorer SPLICE_SITE_USAGE	3	0.0051	0.0059	0.0054
+brain astrocyte	PolyadenylationScorer 	12	0.0018	0.0062	0.0042
+brain astrocyte	SpliceJunctionScorer 	3	0.1039	0.1052	0.1044
+brain endothelial cell	GeneMaskActiveScorer RNA_SEQ	5	0.0151	0.0773	0.0517
+brain endothelial cell	GeneMaskActiveScorer SC_GENE_EXPRESSION	7	2.6788	3.7688	3.4695
+brain endothelial cell	GeneMaskLFCScorer RNA_SEQ	5	-0.0072	-0.0046	-0.0054
+brain endothelial cell	GeneMaskLFCScorer SC_GENE_EXPRESSION	7	0.0039	0.0061	0.0054
+brain endothelial cell	GeneMaskSplicingScorer SPLICE_SITES	2	0.0003	0.0004	0.0003
+brain endothelial cell	GeneMaskSplicingScorer SPLICE_SITE_USAGE	3	0.0002	0.0015	0.0007
+brain endothelial cell	PolyadenylationScorer 	12	0.0017	0.004	0.0027
+brain endothelial cell	SpliceJunctionScorer 	3	0.0832	0.0853	0.0844
+brain pericyte	GeneMaskActiveScorer RNA_SEQ	5	0.022	0.1922	0.1306
+brain pericyte	GeneMaskActiveScorer SC_GENE_EXPRESSION	7	2.7491	3.9389	3.5763
+brain pericyte	GeneMaskLFCScorer RNA_SEQ	5	-0.0174	-0.0109	-0.0134
+brain pericyte	GeneMaskLFCScorer SC_GENE_EXPRESSION	7	-0.0001	0.0086	0.0023
+brain pericyte	GeneMaskSplicingScorer SPLICE_SITES	2	0.0127	0.0306	0.0217
+brain pericyte	GeneMaskSplicingScorer SPLICE_SITE_USAGE	3	0.026	0.0339	0.0287
+brain pericyte	PolyadenylationScorer 	12	0.0018	0.0053	0.0041
+brain pericyte	SpliceJunctionScorer 	3	0.1506	0.1531	0.1521
+brain smooth muscle cell	GeneMaskActiveScorer RNA_SEQ	5	0.0204	0.1128	0.0783
+brain smooth muscle cell	GeneMaskActiveScorer SC_GENE_EXPRESSION	7	2.9916	4.2231	3.8651
+brain smooth muscle cell	GeneMaskLFCScorer RNA_SEQ	5	0.0042	0.0081	0.0056
+brain smooth muscle cell	GeneMaskLFCScorer SC_GENE_EXPRESSION	7	-0.0002	0.0065	0.0021
+brain smooth muscle cell	GeneMaskSplicingScorer SPLICE_SITES	2	0.0014	0.0048	0.0031
+brain smooth muscle cell	GeneMaskSplicingScorer SPLICE_SITE_USAGE	3	0.0021	0.0032	0.0026
+brain smooth muscle cell	PolyadenylationScorer 	12	0.0024	0.0112	0.0045
+brain smooth muscle cell	SpliceJunctionScorer 	6	0.2172	0.2241	0.2216

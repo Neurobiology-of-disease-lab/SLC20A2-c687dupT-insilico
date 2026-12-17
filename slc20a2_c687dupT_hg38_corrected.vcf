@@ -1,0 +1,4 @@
+##fileformat=VCFv4.2
+##contig=<ID=8>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+8	42444688	c687dupT	C	CA	.	PASS	.

@@ -1,0 +1,7 @@
+input	score	transcript	model
+WT transcript (no PTC)	-0.4711	ENST00000520262.5	NMDetectiveAI.pt (commit 3c04f01), CPU selective_scan_ref
+c.687dup — primary: codon track over mutant CDS, splice track shifted (+1)	0.6539	ENST00000520262.5	NMDetectiveAI.pt (commit 3c04f01), CPU selective_scan_ref
+c.687dup — sensitivity: codon track +1 extra mark	0.6569	ENST00000520262.5	NMDetectiveAI.pt (commit 3c04f01), CPU selective_scan_ref
+c.687dup — sensitivity: splice track not shifted	0.6963	ENST00000520262.5	NMDetectiveAI.pt (commit 3c04f01), CPU selective_scan_ref
+c.687dup — sensitivity: WT annotation tracks (frame not shifted)	-0.4724	ENST00000520262.5	NMDetectiveAI.pt (commit 3c04f01), CPU selective_scan_ref
+WT + TAA at codon 257 (SNV-equivalent PTC)	0.7395	ENST00000520262.5	NMDetectiveAI.pt (commit 3c04f01), CPU selective_scan_ref

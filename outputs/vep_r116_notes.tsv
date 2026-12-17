@@ -1,0 +1,6 @@
+Item	Note
+Consequence / HGVS / impact	Identical in both runs.
+SpliceAI	Delta scores (DS) identical (max 0.02 = no splice effect); delta positions (DP) differ by 1 nt because of insertion anchoring.
+LOEUF	0.644 (web run) vs 0.6669 (REST release 116); gene-level constraint value differs between VEP releases/plugin data, both in the same moderate range.
+rs144390898	Listed by the earlier run under PHENOTYPES; it is a different allele (SNV, ClinVar likely benign) at the same position, not c.687dup.
+GenCC	SLC20A2 - idiopathic basal ganglia calcification 1: Strong, autosomal dominant (Genomics England PanelApp; Labcorp Genetics).

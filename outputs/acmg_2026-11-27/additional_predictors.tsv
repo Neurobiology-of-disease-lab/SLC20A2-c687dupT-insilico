@@ -1,0 +1,3 @@
+Tool	Input	Score	Annotation	Interpretation	Reference
+CADD v1.7 (GRCh38; web scoring of the insertion)	chr8:42444688 C>CA	PHRED 33 (raw 5.890)	FRAME_SHIFT, ENST00000520262	PHRED 33 = top ~0.05% of all possible GRCh38 SNVs; commonly used cut-off 20 (top 1%). ClinGen-calibrated CADD thresholds exist for missense only, so not used for ACMG.	Schubach et al. 2024, doi:10.1093/nar/gkad989
+MutPred-LOF (web server; job 600f31df)	WT 652 aa / mutant 256 aa (sheet 1b_Protein)	0.575	V230fs; affected property: transmembrane region (p = 0.050)	Above the recommended 0.50 threshold (5% FPR) but below the stricter 0.70 threshold (1% FPR); thresholds from Pagel et al. 2017 (0.40 = 10% FPR, 0.50 = 5% FPR, 0.70 = 1% FPR).	Pagel et al. 2017, doi:10.1093/bioinformatics/btx272

@@ -1,0 +1,54 @@
+AutoPVS1
+Home
+(current)
+About
+FAQ
+hg19
+hg38
+Search
+
+
+
+ Variant Info - hg38
+Frameshift: 8-42444688-C-CA
+
+Gene: SLC20A2
+
+pLI: 0.864
+
+Haploinsufficiency: None
+
+cHGVS: NM_001257180.2:c.687dup
+
+pHGVS: NP_001244109.1:p.Val230CysfsTer28
+
+Exon: 6/11
+
+Intron: -/10
+
+OMIM ClinVar gnomAD
+
+ PVS1 Flowchart
+Preliminary Decision Path: NF1
+Nonsense or Frameshift
+Predicted to undergo NMD
+Exon is present in
+biologically-relevant transcript(s)
+VeryStrong
+ Disease Mechanism
+The clinical validity information for SLC20A2 is not available. See more information in ClinGen
+Instead, OMIM gene-phenotype relationships are provided:
+Gene	Phenotype	Inheritance	Clinical Validity	Disease Mechanism Consideration	Adjusted Strength
+SLC20A2	Basal ganglia calcification, idiopathic, 1	AD	
+No Reported Evidence
+Definitive
+Strong
+Moderate
+Limited
+Disputed
+Refuted
+No Reported Evidence
+	Not applicable	
+Address: Building NO.7, BGI Park, No.21 Hongan 3rd Street, Yantian District, Shenzhen
+About
+Contact

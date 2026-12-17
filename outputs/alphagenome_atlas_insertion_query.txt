@@ -1,0 +1,1 @@
+chr8:42444688 C>CA (c.687dup): Reference or alternate bases length > 1 not yet supported.
