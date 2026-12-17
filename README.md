@@ -59,4 +59,4 @@ and are included only as the SLC20A2 extracts needed to reproduce the analysis.
 
 ## Citation
 
-Please cite the article and this archive (Zenodo DOI: <ZENODO DOI>).
+Please cite the article and this archive (Zenodo: https://doi.org/10.5281/zenodo.25324170).

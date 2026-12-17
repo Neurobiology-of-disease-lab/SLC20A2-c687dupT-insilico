@@ -11,7 +11,8 @@ authors:
   - family-names: "Kiris"
     given-names: "Erkan"
     affiliation: "Middle East Technical University (METU), Department of Biological Sciences, Ankara, Türkiye"
-# doi: <ZENODO DOI>  (add after the Zenodo record is created)
+doi: "10.5281/zenodo.25324170"
+repository-code: "https://github.com/Neurobiology-of-disease-lab/SLC20A2-c687dupT-insilico"
 preferred-citation:
   type: article
   title: "Nonsense-Mediated Decay Drives SLC20A2 Haploinsufficiency in Patient-Derived iPSC, NPC, and Astrocyte Models of Primary Familial Brain Calcification"
